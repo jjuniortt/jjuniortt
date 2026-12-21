@@ -4,7 +4,7 @@
 
 Analista de sistemas de João Pessoa/PB. Trabalho com dados, IA e desenvolvimento web para a gestão pública — portais, dashboards e soluções inteligentes. Estudo e ensino IA aplicada e escrevo sobre tecnologia.
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma,python,git,github,azure" width="420" alt="My Skills" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma,python,git,github,azure,ai" width="455" alt="My Skills" /></a>
 
 <div align="center">
  <a href="https://github.com/jjuniortt">
