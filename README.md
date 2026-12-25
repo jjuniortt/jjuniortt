@@ -2,7 +2,7 @@
 
 **Data Analyst | Project Manager | Gestor AI | Prompt Engineer**
 
-Analista de sistemas de João Pessoa/PB. Trabalho com dados, IA e desenvolvimento web para a gestão pública — portais, dashboards e soluções inteligentes. Estudo e ensino IA aplicada e escrevo sobre tecnologia.
+Analista de sistemas. Trabalho com dados, IA e desenvolvimento web para a gestão pública — portais, dashboards e soluções inteligentes. Estudo e ensino IA aplicada e escrevo sobre tecnologia.
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma,python,git,github,azure,postgres,ai" width="490" alt="My Skills" /></a>
 
