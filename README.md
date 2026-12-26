@@ -1,8 +1,8 @@
 # Olá! Eu sou Jonas Tófoli. 🙃
 
-**Data Analyst | Project Manager | Gestor AI | Prompt Engineer**
+**Data Analyst | Project Manager | AI Agent Engineer**
 
-Analista de sistemas. Trabalho com dados, IA e desenvolvimento web para a gestão pública — portais, dashboards e soluções inteligentes. Estudo e ensino IA aplicada e escrevo sobre tecnologia.
+Analista de sistemas por formação e Engenheiro de Agentes de IA. Trabalho com projetos, arquitetura e implementação de sistemas autônomos e soluções baseadas em Generative AI (GenAI). Trabalho com integração de modelos de linguagem (LLMs) a ferramentas, fluxos de automação, memória persistente e arquiteturas **RAG (Retrieval-Augmented Generation)** para transformar processos em aplicações práticas, escaláveis e orientadas a resultados reais.
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma,python,git,github,azure,postgres,ai" width="490" alt="My Skills" /></a>
 
